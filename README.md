@@ -20,7 +20,7 @@
 1. GitHub에서 공개(Public) 저장소를 만듭니다.
 2. **Add file > Upload files**에서 이 폴더 안의 파일을 모두 올리고 **Commit changes**를 누릅니다.
 3. **Settings > Pages**에서 Branch를 `main`, 폴더를 `/ (root)`로 고르고 **Save**를 누릅니다.
-4. 잠시 뒤 `https://아이디.github.io/저장소이름/`에서 열립니다.
+4. 잠시 뒤 `https://inaf214.github.io/fridge/`에서 열립니다.
 
 ## 폰에 설치하기
 
